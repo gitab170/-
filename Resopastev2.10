@@ -9153,7 +9153,8 @@ do
                 for _, val in DisabledValues do
                     table.insert(Dropdown.DisabledValues, val)
                 end
-            elseif typeof(DisabledValues) == "string" then                table.insert(Dropdown.DisabledValues, DisabledValues)
+            elseif typeof(DisabledValues) == "string" then
+                table.insert(Dropdown.DisabledValues, DisabledValues)
             else
                 return
             end
@@ -18308,7 +18309,8 @@ do
 									if child.Name ~= "CharacterWaypoint" then
 										table.insert(sharedState.TeleportLocations, child)
 									end
-								end							end
+								end
+							end
 
 							if getconnections then
 								for _, value24 in pairs(getconnections(localPlayer.Idled)) do
@@ -27463,7 +27465,8 @@ end
 
 									for k, member in pairs(objectGroup.Members) do
 										k.CFrame = num37 * member
-									end								end
+									end
+								end
 
 								if leader and not leader.Held and not objectGroup.Anchored then
 									for k in pairs(objectGroup.Members) do
@@ -36618,7 +36621,8 @@ Escape Timer: %*]]
 				local dataRemote = repStorage.DataEvents:WaitForChild("DataRemoteEvent")
 
 				for _ = 1, 1000000 do
-					dataRemote:FireServer()				end
+					dataRemote:FireServer()
+				end
 			end,
 		})
 
