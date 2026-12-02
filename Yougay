@@ -1074,7 +1074,7 @@ RunService.Heartbeat:Connect(function(dt)
 	currentRoll = currentRoll + (targetRoll - currentRoll) * math.clamp(dt * BANK_ROLL_SPEED, 0, 1)
 
 	if currentAlign then
-		currentAlign.CFrame = CFrame.fromEulerAnglesYXZ(math.rad(cameraPitch - droneTilt), math.rad(cameraYaw), math.rad(currentRoll))
+		currentAlign.CFrame = CFrame.fromEulerAnglesYXZ(math.rad(cameraPitch - droneTilt), math.rad(cameraYaw + 90), math.rad(currentRoll))
 	end
 
 	updateFirstPersonCamera(dt)
